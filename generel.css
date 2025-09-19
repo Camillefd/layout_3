@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.grid_1 {
+  place-self: center;
+  width: 100%;
+  margin: 40px;
+  max-width: 1200px;
+}
+
+img {
+  height: auto;
+  margin-block: 0.5rem;
+  display: block;
+  align-self: auto;
+  object-fit: cover;
+}
